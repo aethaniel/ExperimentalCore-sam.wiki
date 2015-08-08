@@ -1,0 +1,75 @@
+Welcome to the ExperimentalCore-sam wiki!
+
+This Experimental port intends to support AT91SAM devices sharing the same peripheral set:
+- ATSAM4S
+- ATSAM4E
+- ATSAMG55
+- ATSAM3X or ATSAM3A
+
+List of boards to be supported (as of 2015/07/01)
+- Arduino Due
+- Atmel SAM4S Xplained
+- Atmel SAM4S Xplained Pro
+- Atmel SAM4E Xplained Pro
+- Atmel SAMG55 Xplained Pro
+- Logos Arachnio Due (added 2015/08)
+- Poppy Core (added 2015/08)
+
+As all of these devices don't share the same internal bootloader, a common one will be put in place:
+[OpenBLT](http://www.feaser.com/openblt/doku.php?id=homepage)
+
+# Task list
+## Setup ATSAM4S
+- [ ] Device startup code
+- [ ] Linker scripts (variant_without_bootloader.ld and variant_with_bootloader.ld)
+- [ ] OpenOCD script (variant.cfg)
+- [ ] GDB script (variant.gdb)
+- [ ] Variant pinmap
+- [ ] Variant init code
+
+## Setup ATSAM4E
+- [ ] Device startup code
+- [ ] Linker scripts (variant_without_bootloader.ld and variant_with_bootloader.ld)
+- [ ] OpenOCD script (variant.cfg)
+- [ ] GDB script (variant.gdb)
+- [ ] Variant pinmap
+- [ ] Variant init code
+
+## Setup ATSAM3X
+- [ ] Device startup code
+- [ ] Linker scripts (variant_without_bootloader.ld and variant_with_bootloader.ld)
+- [ ] OpenOCD script (variant.cfg)
+- [ ] GDB script (variant.gdb)
+- [ ] Variant pinmap
+- [ ] Variant init code
+
+## Setup ATSAMG55
+- [ ] Device startup code
+- [ ] Linker scripts (variant_without_bootloader.ld and variant_with_bootloader.ld)
+- [ ] OpenOCD script (variant.cfg)
+- [ ] GDB script (variant.gdb)
+- [ ] Variant pinmap
+- [ ] Variant init code
+
+## Build
+- [X] Add all boards to boards.txt
+
+## Core API
+- [ ] Digital API
+- [ ] Interrupt API
+- [ ] Analog API
+- [ ] Pulse API
+- [ ] Tone API
+- [ ] Delay API
+- [ ] Reset API
+- [ ] Serial API
+- [ ] SPI API
+- [ ] I²C API
+
+## Libraries
+- [ ] Servo
+- [ ] USB device stack
+- [ ] USB Host stack
+
+## Bootloader
+- [ ] port
