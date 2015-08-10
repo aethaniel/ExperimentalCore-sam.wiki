@@ -5,6 +5,7 @@ This Experimental port intends to support AT91SAM devices sharing the same perip
 - ATSAM4E
 - ATSAMG55
 - ATSAM3X or ATSAM3A
+
 The goal is to obtain a perfect replacement solution for current SAM hardware folder present in Arduino deliveries. This means there shall not be any regression in the Arduino Due support.
 
 List of boards to be supported (as of 2015/07/01)
