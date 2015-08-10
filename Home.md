@@ -1,6 +1,6 @@
 Welcome to the ExperimentalCore-sam wiki!
 
-This Experimental port intends to support AT91SAM devices sharing the same peripheral set:
+This Experimental port intends to support some AT91SAM devices sharing the same peripheral set:
 - ATSAM4S
 - ATSAM4E
 - ATSAMG55
