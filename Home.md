@@ -72,4 +72,10 @@ As all of these devices don't share the same internal bootloader, a common one w
 - [ ] USB Host stack
 
 ## Bootloader
-- [ ] port
+- [ ] add common SAM drivers (Clocks, GPIO, Serial, USB device)
+- [ ] add simple USB device stack. Must work on Win, MacOS, Linux and support USB SS hosts
+- [ ] add Serial port for Arduino Due (SAM3X8E)
+- [ ] add Serial port for Atmel SAM4S-Xplained (SAM4S16C)
+- [ ] add Serial port for Atmel SAM4S-Xplained Pro (SAM4SD32C)
+- [ ] add Serial port for Atmel SAMG55-Xplained Pro (SAMG55J19)
+- [ ] add Serial port for Atmel SAM4E-Xplained Pro (SAM4E16E)
