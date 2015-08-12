@@ -8,7 +8,7 @@ Once powered up, the core will load the **S**tack **P**ointer value into `SP` co
 Reset_Handler can be found in variant_startup (e.g. ExperimentalCore-sam\variants\atmel_sam4s_xplained\variant_startup.c). This goal is mainly to copy symbols present in flash (e.g. initialized variables, RAM functions) to internal or external RAM, depending on the system/board.
 Right after these memory copies, we can find two interesting function calls `SystemInit()` and `main()`:
 
-``` C
+```C
 /**
  * \brief This is the code that gets called on processor reset.
  * Initializes the device and call the main() routine.
@@ -38,9 +38,7 @@ void Reset_Handler( void )
     }
   }
 
-  /* Initialize the C library */
-//  __libc_init_array();
-
+  /* Initialize the system */
   SystemInit() ;
 
   /* Branch to main function */
