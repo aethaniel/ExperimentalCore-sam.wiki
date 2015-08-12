@@ -1,5 +1,6 @@
 Welcome to the ExperimentalCore-sam wiki!
 
+# Objectives
 This Experimental port intends to support some AT91SAM devices sharing the same peripheral set:
 - ATSAM4S
 - ATSAM4E
@@ -8,6 +9,7 @@ This Experimental port intends to support some AT91SAM devices sharing the same 
 
 The goal is to obtain a perfect replacement solution for current SAM hardware folder present in Arduino deliveries. This means there shall not be any regression in the Arduino Due support.
 
+# Boards and devices
 List of boards to be supported (as of 2015/07/01)
 - Arduino Due (ATSAM3X8E)
 - Atmel SAM4S Xplained (ATSAM4S16C)
