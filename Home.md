@@ -23,6 +23,8 @@ As all of these devices don't share the same internal bootloader, a common one w
 [OpenBLT](http://www.feaser.com/openblt/doku.php?id=homepage)
 
 # Task list
+A completed checkbox means: code implemented, validated on all boards and published.
+
 ## Setup ATSAM4S
 - [ ] Device startup code
 - [ ] Linker scripts (variant_without_bootloader.ld and variant_with_bootloader.ld)
