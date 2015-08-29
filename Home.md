@@ -16,7 +16,7 @@ List of boards to be supported (as of 2015/07/01)
 - Atmel SAM4S Xplained Pro (ATSAM4SD32C)
 - Atmel SAM4E Xplained Pro (ATSAM4E16E)
 - Atmel SAMG55 Xplained Pro (ATSAMG55J19)
-- Logos Arachnio Due (added 2015/08)
+- Logos Eletromechanical Arachnio Due (added 2015/08)
 - Poppy Core  (ATSAMG55G19) (added 2015/08)
 
 As all of these devices don't share the same internal bootloader, a common one will be put in place:
