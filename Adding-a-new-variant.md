@@ -154,7 +154,7 @@ const PinDescription g_aPinMap[]=
 };
 ```
 
-where the first field is an index from a given table (kind of abstraction of device specific peripherals):
+where the first field (iPort) is an index from a given table (kind of abstraction of device specific peripherals):
 ```C
 const Port Ports[NUM_PORTS]=
 {
@@ -163,6 +163,28 @@ const Port Ports[NUM_PORTS]=
   { .pGPIO=PIOC, .ulId=ID_PIOC }
 };
 ```
+Second parameter (ulPin) is the pin bit on a given GPIO port. For example, PIOC_23 constant is defined in Atmel SAM4S header files as
+```C
+#define PIO_PC23            (1u << 23) /**< \brief Pin Controlled by PC23 */
+```
+
+ulPinType is one of the EGPIOType values defining the chosen multiplexer for the given variant board:
+```C
+typedef enum _EGPIOType
+{
+  GPIO_NOMUX,
+  GPIO_PERIPH_A,
+  GPIO_PERIPH_B,
+#ifdef PIOC
+  GPIO_PERIPH_C, // Only on SAM4S and SAM4E
+#endif /* PIOC */
+#ifdef PIOD
+  GPIO_PERIPH_D // Only on some SAM4S
+#endif /* PIOD */
+} EGPIOType ;
+```
+
+It is similar for last 3 parameters ulADCChannelNumber, ulPWMChannel, ulTimerChannel and the corresponding types can be found in https://github.com/aethaniel/ExperimentalCore-sam/blob/master/cores/arduino/port_sam/core_variant.h
 
 ## :scroll: variant_init.cpp
 This file **must** contain the function
