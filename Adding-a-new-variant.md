@@ -131,6 +131,29 @@ typedef struct _PinDescription
 extern const PinDescription g_aPinMap[] ;
 ```
 
+The resulting list should be somehow like that (including welcomed comments :wink:):
+```C
+/*
+ * Pins descriptions
+ */
+const PinDescription g_aPinMap[]=
+{
+/*
+ * +------------+------------------+--------+-----------------+--------------------------------------------------------------------------------------------------------
+ * + Pin number +  Board pin       |  PIN   | Label/Name      | Comments (* is for default peripheral in use)
+ * +------------+------------------+--------+-----------------+--------------------------------------------------------------------------------------------------------
+ * |            | Serial           |        |                 |
+ * +------------+------------------+--------+-----------------+--------------------------------------------------------------------------------------------------------
+ * | 0          |                  |  PB2   | ICE USB Serial  | URXD1
+ * | 1          |                  |  PB3   | ICE USB Serial  | UTXD1
+ * +------------+------------------+--------+-----------------+--------------------------------------------------------------------------------------------------------
+*/
+  { PORTB, PIO_PB2A_URXD1, GPIO_PERIPH_A, No_Analog_Channel, NOT_ON_PWM,  NOT_ON_TIMER }, // URXD1
+  { PORTB, PIO_PB3A_UTXD1, GPIO_PERIPH_A, No_Analog_Channel, NOT_ON_PWM,  NOT_ON_TIMER }, // UTXD1
+...
+};
+```
+
 ## :scroll: variant_init.cpp
 This file **must** contain the function
 
