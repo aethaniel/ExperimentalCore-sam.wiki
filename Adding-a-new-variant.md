@@ -9,8 +9,8 @@ Current included (or planned to be) variants are:
 * [Atmel SAM4S Xplained](https://github.com/aethaniel/ExperimentalCore-sam/tree/master/variants/atmel_sam4s_xplained)
 * [Atmel SAM4S Xplained Pro](https://github.com/aethaniel/ExperimentalCore-sam/tree/master/variants/atmel_sam4s_xplained_pro)
 * [Atmel SAMG55 Xplained Pro](https://github.com/aethaniel/ExperimentalCore-sam/tree/master/variants/atmel_samg55_xplained_pro)
-* [Logos Electromechanical Arachnio Due](https://github.com/aethaniel/ExperimentalCore-sam/tree/master/variants/logos_arachnio_due)
-* [Poppy Core](https://github.com/aethaniel/ExperimentalCore-sam/tree/master/variants/poppy_core)
+* [Logos Electromechanical Arachnio Due](https://github.com/aethaniel/ExperimentalCore-sam/tree/master/variants/logos_arachnio_due) (ATSAM4S based)
+* [Poppy Core](https://github.com/aethaniel/ExperimentalCore-sam/tree/master/variants/poppy_core) (ATSAMG55 based)
 
 # :open_file_folder: Variant folder content
 ## :file_folder: debug_scripts/
