@@ -154,6 +154,16 @@ const PinDescription g_aPinMap[]=
 };
 ```
 
+where the first field is an index from a given table (kind of abstraction of device specific peripherals):
+```C
+const Port Ports[NUM_PORTS]=
+{
+  { .pGPIO=PIOA, .ulId=ID_PIOA },
+  { .pGPIO=PIOB, .ulId=ID_PIOB },
+  { .pGPIO=PIOC, .ulId=ID_PIOC }
+};
+```
+
 ## :scroll: variant_init.cpp
 This file **must** contain the function
 
