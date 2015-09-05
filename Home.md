@@ -25,7 +25,7 @@ As all of these devices don't share the same internal bootloader, a common one w
 # Task list
 A completed checkbox means: code implemented, validated on all boards and published.
 
-## Setup ATSAM4S
+## Setup Atmel SAM4S Xplained
 - [x] Device startup code
 - [x] Linker scripts (variant_without_bootloader.ld and variant_with_bootloader.ld)
 - [x] OpenOCD script (variant.cfg)
@@ -33,7 +33,7 @@ A completed checkbox means: code implemented, validated on all boards and publis
 - [ ] Variant pinmap
 - [ ] Variant init code
 
-## Setup ATSAM4E
+## Setup Atmel SAM4S Xplained Pro
 - [x] Device startup code
 - [x] Linker scripts (variant_without_bootloader.ld and variant_with_bootloader.ld)
 - [x] OpenOCD script (variant.cfg)
@@ -41,7 +41,15 @@ A completed checkbox means: code implemented, validated on all boards and publis
 - [ ] Variant pinmap
 - [ ] Variant init code
 
-## Setup ATSAM3X
+## Setup Atmel SAM4E Xplained Pro
+- [x] Device startup code
+- [x] Linker scripts (variant_without_bootloader.ld and variant_with_bootloader.ld)
+- [x] OpenOCD script (variant.cfg)
+- [x] GDB script (variant.gdb)
+- [ ] Variant pinmap
+- [ ] Variant init code
+
+## Setup Arduino Due
 - [ ] Device startup code
 - [ ] Linker scripts (variant_without_bootloader.ld and variant_with_bootloader.ld)
 - [ ] OpenOCD script (variant.cfg)
@@ -49,13 +57,30 @@ A completed checkbox means: code implemented, validated on all boards and publis
 - [ ] Variant pinmap
 - [ ] Variant init code
 
-## Setup ATSAMG55
+## Setup Atmel SAMG55 Xplained Pro
 - [ ] Device startup code
-- [ ] Linker scripts (variant_without_bootloader.ld and variant_with_bootloader.ld)
-- [ ] OpenOCD script (variant.cfg)
-- [ ] GDB script (variant.gdb)
+- [x] Linker scripts (variant_without_bootloader.ld and variant_with_bootloader.ld)
+- [x] OpenOCD script (variant.cfg)
+- [x] GDB script (variant.gdb)
 - [ ] Variant pinmap
 - [ ] Variant init code
+
+## Setup Logos Eletromechanical Arachnio Due
+- [x] Device startup code
+- [x] Linker scripts (variant_without_bootloader.ld and variant_with_bootloader.ld)
+- [x] OpenOCD script (variant.cfg)
+- [x] GDB script (variant.gdb)
+- [ ] Variant pinmap
+- [ ] Variant init code
+
+## Setup Poppy Core
+- [ ] Device startup code
+- [x] Linker scripts (variant_without_bootloader.ld and variant_with_bootloader.ld)
+- [x] OpenOCD script (variant.cfg)
+- [x] GDB script (variant.gdb)
+- [ ] Variant pinmap
+- [ ] Variant init code
+
 
 ## Build
 - [X] Add all boards to boards.txt
