@@ -50,7 +50,7 @@ A completed checkbox means: code implemented, validated on all boards and publis
 - [ ] Variant init code
 
 ## Setup Arduino Due
-- [ ] Device startup code
+- [x] Device startup code
 - [x] Linker scripts (variant_without_bootloader.ld and variant_with_bootloader.ld)
 - [x] OpenOCD script (variant.cfg)
 - [x] GDB script (variant.gdb)
