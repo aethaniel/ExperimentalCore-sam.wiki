@@ -26,18 +26,18 @@ As all of these devices don't share the same internal bootloader, a common one w
 A completed checkbox means: code implemented, validated on all boards and published.
 
 ## Setup ATSAM4S
-- [ ] Device startup code
-- [ ] Linker scripts (variant_without_bootloader.ld and variant_with_bootloader.ld)
-- [ ] OpenOCD script (variant.cfg)
-- [ ] GDB script (variant.gdb)
+- [x] Device startup code
+- [x] Linker scripts (variant_without_bootloader.ld and variant_with_bootloader.ld)
+- [x] OpenOCD script (variant.cfg)
+- [x] GDB script (variant.gdb)
 - [ ] Variant pinmap
 - [ ] Variant init code
 
 ## Setup ATSAM4E
-- [ ] Device startup code
-- [ ] Linker scripts (variant_without_bootloader.ld and variant_with_bootloader.ld)
-- [ ] OpenOCD script (variant.cfg)
-- [ ] GDB script (variant.gdb)
+- [x] Device startup code
+- [x] Linker scripts (variant_without_bootloader.ld and variant_with_bootloader.ld)
+- [x] OpenOCD script (variant.cfg)
+- [x] GDB script (variant.gdb)
 - [ ] Variant pinmap
 - [ ] Variant init code
 
@@ -61,12 +61,12 @@ A completed checkbox means: code implemented, validated on all boards and publis
 - [X] Add all boards to boards.txt
 
 ## Core API
-- [ ] Digital API
+- [x] Digital API
 - [ ] Interrupt API
 - [ ] Analog API
-- [ ] Pulse API
+- [x] Pulse API
 - [ ] Tone API
-- [ ] Delay API
+- [x] Delay API
 - [ ] Reset API
 - [ ] Serial API
 - [ ] SPI API
