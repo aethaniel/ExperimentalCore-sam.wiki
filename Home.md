@@ -51,9 +51,9 @@ A completed checkbox means: code implemented, validated on all boards and publis
 
 ## Setup Arduino Due
 - [ ] Device startup code
-- [ ] Linker scripts (variant_without_bootloader.ld and variant_with_bootloader.ld)
-- [ ] OpenOCD script (variant.cfg)
-- [ ] GDB script (variant.gdb)
+- [x] Linker scripts (variant_without_bootloader.ld and variant_with_bootloader.ld)
+- [x] OpenOCD script (variant.cfg)
+- [x] GDB script (variant.gdb)
 - [ ] Variant pinmap
 - [ ] Variant init code
 
