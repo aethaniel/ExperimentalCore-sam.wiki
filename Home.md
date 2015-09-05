@@ -60,6 +60,11 @@ A completed checkbox means: code implemented, validated on all boards and publis
 ## Build
 - [X] Add all boards to boards.txt
 
+## Improvements
+- [x] Boot using only Cortex-M vectors
+- [ ] Put vectors in RAM
+- [ ] Add simple dynamic vector API
+
 ## Core API
 - [x] Digital API
 - [ ] Interrupt API
