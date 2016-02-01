@@ -16,7 +16,6 @@ List of boards to be supported (as of 2015/07/01)
 - Atmel SAM4S Xplained Pro (ATSAM4SD32C)
 - Atmel SAM4E Xplained Pro (ATSAM4E16E)
 - Atmel SAMG55 Xplained Pro (ATSAMG55J19)
-- Logos Eletromechanical [Arachnio Due (ATSAM4S)](https://hackaday.io/project/5192-arachnio-due) (added 2015/08)
 - Poppy Core  (ATSAMG55G19) (added 2015/08) 
 
 As all of these devices don't share the same internal bootloader, a common one will be put in place:
@@ -65,14 +64,6 @@ A completed checkbox means: code implemented, validated on all boards and publis
 - [ ] Variant pinmap
 - [ ] Variant init code
 
-## Setup Logos Eletromechanical Arachnio Due
-- [x] Device startup code
-- [x] Linker scripts (variant_without_bootloader.ld and variant_with_bootloader.ld)
-- [x] OpenOCD script (variant.cfg)
-- [x] GDB script (variant.gdb)
-- [ ] Variant pinmap
-- [ ] Variant init code
-
 ## Setup Poppy Core
 - [ ] Device startup code
 - [x] Linker scripts (variant_without_bootloader.ld and variant_with_bootloader.ld)
@@ -87,8 +78,8 @@ A completed checkbox means: code implemented, validated on all boards and publis
 
 ## Improvements
 - [x] Boot using only Cortex-M vectors
-- [ ] Put vectors in RAM
-- [ ] Add simple dynamic vector API
+- [x] Put vectors in RAM
+- [x] Add simple dynamic vector API
 
 ## Core API
 - [x] Digital API
